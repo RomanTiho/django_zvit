@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    {% load static %}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tour&amp;Book — Про готель</title>
+    <meta name="description" content="Дізнайтеся більше про готель Tour&amp;Book: наша історія, послуги та переваги.">
+
+    <meta property="og:title" content="Tour&amp;Book — Про готель">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/about/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1600&auto=format&fit=crop">
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="stylesheet" href="{% static 'assets/css/style.css' %}">
+    <link rel="manifest" href="{% static 'manifest.webmanifest' %}">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2356ccf2'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-size='28' font-family='Segoe UI' fill='%230b0c10'%3ET%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <a href="{% url 'frontend' %}" style="color: inherit; text-decoration: none;">Tour&amp;Book</a>
+            </div>
+            <nav class="nav" role="navigation" aria-label="Головна навігація">
+                <a href="{% url 'frontend' %}">Головна</a>
+                <a href="{% url 'about' %}" class="active">Про готель</a>
+                <a href="{% url 'contacts' %}">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <h1>Про готель Tour&amp;Book</h1>
+                    <p>Сучасний готель у серці міста, де комфорт зустрічається з елегантністю. Ми створюємо незабутні враження для наших гостей.</p>
+                </div>
+                <div class="hero-media">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=1200&auto=format&fit=crop" alt="Готель Tour&amp;Book" loading="eager">
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Наша історія</h2>
+                    <p>Готель Tour&amp;Book був заснований у 2020 році з метою створення унікального місця для відпочинку, де кожен гость відчуває особливу турботу та увагу. Наша команда працює над тим, щоб зробити ваш перебування максимально комфортним та незабутнім.</p>
+                    
+                    <p>Ми розташовані у самому серці міста, що дозволяє нашим гостям легко дістатися до основних пам'яток, бізнес-центрів та розважальних закладів. Наш готель поєднує в собі сучасні зручності з традиційною гостинністю.</p>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1200&auto=format&fit=crop" alt="Інтер'єр готелю" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2>Наші послуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Різноманітні номери</h3>
+                    <p>Від стандартних номерів до розкішних сьютів - у нас є ідеальний варіант для кожного гостя</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Ресторан</h3>
+                    <p>Смачна кухня з використанням свіжих місцевих продуктів та широкий вибір страв</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏊</div>
+                    <h3>СПА та басейн</h3>
+                    <p>Можливість розслабитися після насиченого дня в нашому СПА-центрі</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Трансфер</h3>
+                    <p>Зручний трансфер до аеропорту та інших місць за попередньою домовленістю</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>Бізнес-центр</h3>
+                    <p>Повністю обладнаний бізнес-центр для ділових поїздок та конференцій</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Екскурсії</h3>
+                    <p>Організація екскурсій та туристичних маршрутів по місту та околицях</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <h2>Наші переваги</h2>
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <div class="advantage-number">24/7</div>
+                    <h3>Цілодобовий сервіс</h3>
+                    <p>Наша команда працює цілодобово, щоб забезпечити вам максимальний комфорт</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-number">100%</div>
+                    <h3>Безпека</h3>
+                    <p>Сучасні системи безпеки та відеоспостереження для вашого спокою</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-number">5★</div>
+                    <h3>Якість</h3>
+                    <p>Високі стандарти обслуговування та регулярне оновлення номерів</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-number">1000+</div>
+                    <h3>Задоволених гостей</h3>
+                    <p>Більше тисячі гостей обирають нас для своїх поїздок</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container">
+            <div class="cta-section">
+                <h2>Готові забронювати номер?</h2>
+                <p>Оберіть ідеальний номер для вашого відпочинку та насолоджуйтесь незабутніми враженнями</p>
+                <a href="{% url 'frontend' %}" class="btn btn-primary">Переглянути номери</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tour&amp;Book</h3>
+                    <p>Сучасне бронювання готелів з інтерактивними турами та зручним сервісом.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакти</h4>
+                    <p>📞 +38 (044) 123‑45‑67</p>
+                    <p>✉️ info@tourbook.demo</p>
+                    <p>📍 вул. Прикладна, 1, Київ</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Сервіс</h4>
+                    <p>🕐 Пн‑Нд, 08:00–22:00</p>
+                    <p>💳 Безпечна оплата</p>
+                    <p>📱 Мобільна версія</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Соціальні мережі</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Telegram">✈️</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>© Tour&amp;Book, 2025. Всі права захищені.</div>
+                <div class="muted">Демо-версія багатосторінкового сайту</div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookieBanner" class="cookie-banner hidden" role="dialog" aria-live="polite" aria-label="Повідомлення про cookies">
+        <div class="container cookie-inner">
+            <span>Ми використовуємо cookies для аналітики та покращення сервісу.</span>
+            <div class="cookie-actions">
+                <button id="acceptCookies" class="btn btn-primary" type="button">Погоджуюсь</button>
+                <button id="rejectCookies" class="btn" type="button">Лише необхідні</button>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="{% static 'assets/js/main.js' %}"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function(){
+          navigator.serviceWorker.register('{% static 'sw.js' %}').catch(console.warn);
+        });
+      }
+    </script>
+
+</body>
+</html>
